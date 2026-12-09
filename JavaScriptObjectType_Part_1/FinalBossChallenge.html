@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Analyzer</title>
+    <style>
+        body
+        {
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Final Boss Challenge</h2>
+    <script>
+        let student = {
+    		name: "Bharath",
+    		age: 22,
+    		city: "Hyderabad",
+    		course: "Java Full Stack",
+			isPlaced: false
+		};
+        Object.entries(student).map(function(items)
+        {
+            document.write(`${items.join(' : ')}<br>`);
+        });
+
+//  Task 1
+//  Print all property names using "for...in".
+        document.write(`<br><b>  Task 1 : Print all property names using "for...in".</b><br>`);
+        for(var i in student)
+        {
+            document.write(`${i} <br>`)
+        }
+
+//  Task 2
+//  Print all values using only for...in.
+
+        document.write(`<br><b> Task 2 : Print all values names using only "for...in".</b><br>`);
+        for(var i in student)
+        {
+            document.write(`${student[i]} <br>`)
+        }
+
+//  Task 3
+//  Print all keys using Object.keys().
+        document.write(`<br> <b> Task 3 : Print all keys using Object.keys().</b><br>`);
+        Object.keys(student).map(function(items)
+        {
+            document.write(`${items} <br>`);
+        });
+        
+//  Task 4
+//  Print all keys using Object.values().
+        document.write(`<br> <b> Task 4 : Print all keys using Object.values().</b><br>`);
+        Object.values(student).map(function(items)
+        {
+            document.write(`${items} <br>`);
+        });
+
+//  Task 5
+//  Print all keys using Object.entries().
+        document.write(`<br> <b> Task 5 : Print all keys using Object.entries().</b><br>`);
+        Object.entries(student).map(function(items)
+        {
+            document.write(`${items.join(' : ')}<br>`);
+        });
+
+//  Task 6
+//  Store the property name inside a variable.
+//  Using Bracket Notation, print 'Java Full Stack'
+        document.write(`<br> <b> Task 6 : Store the property name inside a variable.</b> <br>`);
+        var Course = student["course"];
+        document.write(Course);
+
+//  Task 7
+//  Add a new property college : "ABC Engineering College"
+//  Print the complete object.
+        document.write(`<br><br><b> Task 7 : Add a new property college : "ABC Engineering College" </b> <br>`);
+        student.college = "ABC Engineering College";
+         Object.entries(student).map(function(items)
+        {
+            document.write(`${items.join(' : ')}<br>`);
+        });   
+
+//  Task 8
+//  Create the following array.
+//	let skills = ["HTML","CSS","JavaScript"];
+// Add	skills.city = "Hyderabad";
+/*
+    Now print
+	skills.length
+	skills.city
+	skills
+*/
+        document.write(`<br> <br> <b> Task 8 : Create the following array.
+                        let skills = ["HTML","CSS","JavaScript"]; <br> 
+                        &emsp;&emsp;&emsp;  Add skills.city = "Hyderabad"; <br>
+                        &emsp;&emsp;&emsp;  Now print <br>
+                        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  skills.length <br>
+                        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  skills.city <br>
+	                    &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  skills</b> <br> <br>` 
+                    );
+        let skills = ["HTML","CSS","JavaScript"];
+        skills.city = "Hyderabad";
+
+        document.write(skills.length+"<br>");
+        document.write(skills.city+"<br>");
+        document.write(skills);
+
+
+// Task 9 
+//  Without using Object.keys(), Object.values(), Object.entries()
+            document.write(`<br><br> <b> Task 9 : Without using Object.keys(), Object.values(), Object.entries() </b> <br>`);
+            for(var property in student)
+            {
+                document.write(`${property} : ${student[property]} <br>`);
+            }
+        
+    </script>
+</body>
+</html>

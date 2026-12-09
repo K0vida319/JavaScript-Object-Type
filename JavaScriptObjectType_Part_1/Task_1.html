@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1</title>
+</head>
+<body>
+    <h2>TASK 1</h2>
+    <script>
+        
+        let student = {
+            name: "Bharath",
+    		age: 25,
+            city: "Hyderabad"
+	    };
+
+//  Print all keys using "Object.keys()".
+        document.write(`<b>Print all keys using "Object.keys()</b> <br>`);
+        document.write(Object.keys(student)+"<br>--------<br>");
+        
+        Object.keys(student).map(function(items)
+        {
+            document.write(`${items} <br>`);
+        });
+        
+
+//  Print all values using "Object.values()".
+        document.write(`<br><b>Print all values using "Object.values()</b> <br>`);
+        document.write(Object.values(student)+"<br>--------<br>");
+        Object.values(student).map(function(items)
+        {
+            document.write(`${items} <br>`);
+        });
+            
+//  Print all key-value pairs using "Object.entries()".
+        document.write(`<br><b>Print all key-value pairs using "Object.entries()"</b> <br>`);
+        document.write(Object.entries(student)+"<br>--------<br>");
+        Object.entries(student).map(function(items)
+        {
+            document.write(`${items.join(" : ")} <br>`);
+        });
+
+        </script>
+    </body>
+</html>
