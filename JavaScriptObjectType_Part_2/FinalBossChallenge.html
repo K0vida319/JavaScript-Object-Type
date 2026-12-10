@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Security Vault</title>
+</head>
+<body>
+    <script>
+/*
+    Create the following object:
+
+    let emp = {
+        id: 101,
+        name: "Rahul",
+        department: "Java",
+        salary: 75000,
+        city: "Hyderabad"
+    };
+*/
+        let emp = {
+            id: 101,
+            name: "Rahul",
+            department: "Java",
+            salary: 75000,
+            city: "Hyderabad"
+        };
+
+//  Also create a Symbol. 
+//  let password = Symbol();
+//  Store, "ABCD@123" using the Symbol.
+
+        let password = Symbol();
+        emp[password] = "ABCD@123";
+
+
+//  Task-1: Print all visible keys
+        Object.keys(emp).map(function(key)
+        {
+            document.write(`${key}<br>`);
+        });
+
+
+//  Task-2: Print all visible values.
+        Object.values(emp).map(function(value)
+        {
+            document.write(`${value}<br>`);
+        });
+
+
+//  Task-3: Print all visible key-value pairs.
+        Object.entries(emp).map(function(items)
+        {
+            document.write(`${items.join(" : ")}<br>`);
+        });
+
+
+//  Task-4: Print the hidden password.
+        document.write(emp[password]+"<br>");
+
+
+//  Task-5: Delete salary and city.
+        delete emp.salary;
+        delete emp.city;
+
+
+// Task-6:  Print the updated object.
+        Object.entries(emp).map(function(items)
+        {
+            document.write(`${items.join(" : ")}<br>`);
+        });
+
+
+/*
+    Task-7:
+        Using a "for...in" loop, print:
+                        id : 101
+                        name : Rahul
+                        department : Java
+    (Symbol property should not appear.)
+*/
+        for(var property in emp)
+        {
+            document.write(`${property} : ${emp[property]}<br>`);
+        }
+
+        
+/*
+    Task-8:
+        Without using:
+            Object.keys()
+            Object.values()
+            Object.entries()
+        Print:
+            Hidden Password : ABCD@123
+            Visible Properties :
+                    id : 101
+                    name : Rahul
+                    department : JavaT
+*/  
+        document.write(`Hidden Password : ${emp[password]}<br>`);
+        document.write(`Visible Properties : <br>`);
+        for(var property in emp)
+        {
+            document.write(`${property} : ${emp[property]}<br>`);
+        }
+
+    </script>
+</body>
+</html>

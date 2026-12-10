@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Validator</title>
+</head>
+<body>
+    <h2>Task 4</h2>
+    <script>
+//  Create the following object,
+        let user = {
+            username:"bharath",
+            email:"bharath@gmail.com",
+            password:"Java@123",
+            role:"Admin"
+        };
+
+//  Create another array,
+        let mandatoryFields = [
+            "username",
+            "email",
+            "password",
+            "mobile",
+            "address"
+        ];
+
+        Object.entries(user).map(function(items)
+        {
+            document.write(`${items.join(" : ")}<br>`);
+        });
+
+        mandatoryFields.map(function(items)
+        {
+            document.write(`<br>${items}`);
+        });
+    
+        document.write("<br><br>");
+//  Check every mandatory field using the " in operator".
+        let available = 0, missing = 0;
+        mandatoryFields.map(function(items)
+        {
+            if(items in user){
+                document.write(`${items} - Available<br>`);
+                available++;
+            }    
+            else{
+                document.write(`${items} - Missing<br>`);
+                missing++;
+            }
+        });
+
+        document.write(` <br> Total Avalibale : ${available} <br> Total Missing : ${missing} `);
+
+    </script>
+</body>
+</html>

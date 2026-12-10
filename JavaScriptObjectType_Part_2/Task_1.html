@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1</title>
+</head>
+<body>
+    <h2>Task 1</h2>
+    <script>
+//  Create an object with one Symbol property and three normal properties.
+        let rating = Symbol();
+        let product = {
+            name : "Phone",
+            [rating] : 4.3,
+            price : 45000
+        }
+
+//  Print using Object.keys().
+        document.write(`<b>Print using Object.keys().</b><br>`);
+        Object.keys(product).map(function(items)
+        {
+            document.write(`${items}<br>`);
+        });
+
+//  Print using Object.entries()
+        document.write(`<br><b>Print using Object.enyries().</b><br>`);
+        Object.entries(product).map(function(items)
+        {
+            document.write(`${items}<br>`);
+        });
+
+//  Print Symbol value separately
+        document.write(`<br><b>Print Symbol value separately</b><br>`);
+        document.write(`${product[rating]}`);
+    </script>
+</body>
+</html>
