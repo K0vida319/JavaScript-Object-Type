@@ -6,6 +6,7 @@
     <title>Employee Security Vault</title>
 </head>
 <body>
+    <h2>Final Boss Challenge</h2>
     <script>
 /*
     Create the following object:
@@ -26,6 +27,12 @@
             city: "Hyderabad"
         };
 
+        Object.entries(emp).map(function(items)
+        {
+            document.write(`${items.join(" : ")}<br>`);
+        });
+
+
 //  Also create a Symbol. 
 //  let password = Symbol();
 //  Store, "ABCD@123" using the Symbol.
@@ -35,13 +42,14 @@
 
 
 //  Task-1: Print all visible keys
+        document.write(`<br> <b> Task-1: Print all visible keys </b> <br>`);
         Object.keys(emp).map(function(key)
         {
             document.write(`${key}<br>`);
         });
 
-
 //  Task-2: Print all visible values.
+        document.write(`<br><b> Task-2: Print all visible values. </b><br>`);
         Object.values(emp).map(function(value)
         {
             document.write(`${value}<br>`);
@@ -49,6 +57,7 @@
 
 
 //  Task-3: Print all visible key-value pairs.
+        document.write(`<br><b> Task-3: Print all visible key-value pairs. </b><br>`);
         Object.entries(emp).map(function(items)
         {
             document.write(`${items.join(" : ")}<br>`);
@@ -56,15 +65,18 @@
 
 
 //  Task-4: Print the hidden password.
+        document.write(`<br><b> Task-4: Print the hidden password. </b><br>`);        
         document.write(emp[password]+"<br>");
 
 
 //  Task-5: Delete salary and city.
+        document.write(`<br><b> Task-5: Delete salary and city. </b><br>`);
         delete emp.salary;
         delete emp.city;
 
 
 // Task-6:  Print the updated object.
+        document.write(`<br><b> Task-6:  Print the updated object.</b><br>`);
         Object.entries(emp).map(function(items)
         {
             document.write(`${items.join(" : ")}<br>`);
@@ -79,12 +91,15 @@
                         department : Java
     (Symbol property should not appear.)
 */
+        document.write(`<br><b> Task-7: Using a "for...in" loop, <br>
+            Print - id : 101, name : Rahul, department : Java <br>
+        (Symbol property should not appear.) </b><br>`);
         for(var property in emp)
         {
             document.write(`${property} : ${emp[property]}<br>`);
         }
 
-        
+
 /*
     Task-8:
         Without using:
@@ -98,6 +113,10 @@
                     name : Rahul
                     department : JavaT
 */  
+        document.write(`<br><b>Task-8: Without using: Object.keys(), Object.values(), Object.entries() <br>
+        Print:<br>
+            Hidden Password - ABCD@123<br>
+            Visible Properties - id : 101, name : Rahul, department : Java </b><br>`);
         document.write(`Hidden Password : ${emp[password]}<br>`);
         document.write(`Visible Properties : <br>`);
         for(var property in emp)
