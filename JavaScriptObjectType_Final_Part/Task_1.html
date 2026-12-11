@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task-1: Property Verification using "in"</title>
+</head>
+<body>
+    <h2>Task-1: Property Verification using "in"</h2>
+    <script>
+        let student = {
+            name: "Bharath",
+            age: 22,
+            city: "Hyderabad",
+            course: "Java"
+        };
+/*
+    Check whether "age" exists.
+    Check whether "salary" exists.
+    If the property exists, print:
+			Property Found
+		Otherwise print:
+			Property Not Found
+*/
+        if("age" in student)
+            document.write("Property Found");
+        else 
+            document.write("Property Not Found");
+
+        document.write("<br>");
+
+        if("salary" in student)
+            document.write("Property Found");
+        else 
+            document.write("Property Not Found");
+
+
+    </script>
+</body>
+</html>
