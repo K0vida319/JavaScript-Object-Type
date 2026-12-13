@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missing Property Finder</title>
+</head>
+<body>
+    <h2>Task-4: Missing Property Finder</h2>
+    <script>
+        let mobile = {
+            brand:"Apple",
+            model:"iPhone 15",
+            price:70000
+        };
+
+
+        let requiredProperties = [
+            "brand",
+            "model",
+            "price",
+            "stock",
+            "color"
+        ];
+
+        requiredProperties.map(function(items)
+        {
+            if(items in mobile) document.write(`${items} - Found <br>`);
+            else document.write(`${items} - Missing <br>`);
+        });
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Property Checker</title>
+</head>
+<body>
+    <h2>Task-2: Dynamic Property Checker</h2>
+    <script>
+/*
+    let property = "department";
+    Check whether the property stored inside the variable exists.
+    Change,
+        property = "city";
+    Check again.
+    Display proper messages.
+*/        
+        let employee = {
+            id:101,
+            name:"Rahul",
+            department:"Java",
+            salary:65000
+        };
+
+        let property = "department";
+        
+        if(property in employee)
+            document.write("Property Found");
+        else 
+            document.write("Property Not Found");
+
+        document.write("<br>");
+        property = "city";
+
+        if(property in employee)
+            document.write("Property Found");
+        else 
+            document.write("Property Not Found");
+      
+
+    </script>
+</body>
+</html>
